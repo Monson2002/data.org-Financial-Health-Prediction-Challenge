@@ -33,4 +33,12 @@ Low       0.652942
 Medium    0.298191
 ```
 
+* Missing Value Analysis
+Train Set:
+![Model Architecture](images/train_set_missingValues.png)
+
+Test Set:
+![Model Architecture](images/test_set_missingValues.png)
+
+* There is no imbalance in country distribution.
 
