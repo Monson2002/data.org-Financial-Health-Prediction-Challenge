@@ -1,3 +1,8 @@
+# Best Results (so far)
+extraTrees_cv.ipynb  0.8955028
+catBoost_2.ipynb  0.887927444
+catBoost+LightGBM.ipynb  0.849792823
+
 # Initial Obs. after EDA
 
 * Total 39 cols in train_df and 38 in test_df (minus the "Target" column)
