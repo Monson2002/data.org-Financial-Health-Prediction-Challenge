@@ -6,3 +6,4 @@ scikit-learn
 lightgbm
 catboost
 pytorch-tabnet   
+optuna
