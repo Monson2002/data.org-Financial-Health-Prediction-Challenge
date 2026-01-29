@@ -2,7 +2,8 @@
 
 | Notebook / Approach              | Public LB Score |
 |----------------------------------|-----------------|
-| `solutions_invidual/extraTrees_cv.ipynb`             | **0.8955028**   |
+| `models/extra_trees/extra_trees_k_fold.ipynb`             | **0.899720369**   |
+| `models/extra_trees.ipynb`             | 0.890852035   |
 | `models/logistic_regressor.ipynb`        | 0.871458891     |
 
 # Initial Obs. after EDA
