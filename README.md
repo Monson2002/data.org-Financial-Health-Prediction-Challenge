@@ -51,3 +51,6 @@ Test Set:
 
 * There is no imbalance in country distribution.
 
+# Obs after Training
+
+* Training tree models on top-20 feature in (rf and xtra-trees) are not showing *significant* improvement in LB score, in fact showing a drop in LB score for xtra-trees (and 0.2% inc in rf).
