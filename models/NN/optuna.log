@@ -1,0 +1,46 @@
+nohup: ignoring input
+Using device: cuda
+NVIDIA GeForce RTX 2080 Ti
+(9618, 39) (2405, 38)
+          ID   country  ...  uses_informal_lender  Target
+0  ID_3CFL0U  eswatini  ...             Never had     Low
+1  ID_XWI7G3  zimbabwe  ...               Missing  Medium
+2  ID_TY93LV    malawi  ...               Missing     Low
+3  ID_9OP2C8    malawi  ...              Have now     Low
+4  ID_13REYS  zimbabwe  ...               Missing     Low
+
+[5 rows x 39 columns]
+Starting Optuna Optimization...
+[I 2026-02-08 17:25:33,382] A new study created in memory with name: no-name-93d4697d-b31f-4ba1-853f-bf6728f354a7
+[I 2026-02-08 17:38:46,901] Trial 0 finished with value: 0.8412199993057016 and parameters: {'n_layers': 10, 'n_units_l0': 212, 'n_units_l1': 82, 'n_units_l2': 99, 'n_units_l3': 206, 'n_units_l4': 180, 'n_units_l5': 457, 'n_units_l6': 334, 'n_units_l7': 493, 'n_units_l8': 324, 'n_units_l9': 203, 'activation': 'relu', 'lr': 0.006598075570371949, 'weight_decay': 2.5528149951790944e-05}. Best is trial 0 with value: 0.8412199993057016.
+[I 2026-02-08 17:50:40,300] Trial 1 finished with value: 0.5699082330790468 and parameters: {'n_layers': 7, 'n_units_l0': 157, 'n_units_l1': 449, 'n_units_l2': 325, 'n_units_l3': 377, 'n_units_l4': 107, 'n_units_l5': 399, 'n_units_l6': 417, 'activation': 'tanh', 'lr': 0.006454052539602274, 'weight_decay': 1.686156061583896e-05}. Best is trial 0 with value: 0.8412199993057016.
+[I 2026-02-08 18:02:37,711] Trial 2 finished with value: 0.8459094130615817 and parameters: {'n_layers': 8, 'n_units_l0': 112, 'n_units_l1': 292, 'n_units_l2': 58, 'n_units_l3': 385, 'n_units_l4': 167, 'n_units_l5': 452, 'n_units_l6': 196, 'n_units_l7': 174, 'activation': 'relu', 'lr': 0.00031049239173364665, 'weight_decay': 9.52659883459214e-05}. Best is trial 2 with value: 0.8459094130615817.
+[I 2026-02-08 18:14:32,205] Trial 3 finished with value: 0.8377636181084662 and parameters: {'n_layers': 8, 'n_units_l0': 128, 'n_units_l1': 305, 'n_units_l2': 138, 'n_units_l3': 105, 'n_units_l4': 270, 'n_units_l5': 296, 'n_units_l6': 475, 'n_units_l7': 408, 'activation': 'relu', 'lr': 0.003575906025453495, 'weight_decay': 2.9763021313239198e-05}. Best is trial 2 with value: 0.8459094130615817.
+[I 2026-02-08 18:26:09,045] Trial 4 finished with value: 0.855716936473344 and parameters: {'n_layers': 7, 'n_units_l0': 289, 'n_units_l1': 381, 'n_units_l2': 363, 'n_units_l3': 472, 'n_units_l4': 81, 'n_units_l5': 121, 'n_units_l6': 181, 'activation': 'tanh', 'lr': 0.0008165580235304576, 'weight_decay': 1.7256300329769645e-05}. Best is trial 4 with value: 0.855716936473344.
+[I 2026-02-08 18:39:24,761] Trial 5 finished with value: 0.8661374932932497 and parameters: {'n_layers': 10, 'n_units_l0': 337, 'n_units_l1': 293, 'n_units_l2': 309, 'n_units_l3': 207, 'n_units_l4': 192, 'n_units_l5': 251, 'n_units_l6': 435, 'n_units_l7': 310, 'n_units_l8': 118, 'n_units_l9': 326, 'activation': 'tanh', 'lr': 0.0001308938836822216, 'weight_decay': 0.00021029458571575842}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 18:52:50,286] Trial 6 finished with value: 0.8472876806346271 and parameters: {'n_layers': 10, 'n_units_l0': 222, 'n_units_l1': 283, 'n_units_l2': 85, 'n_units_l3': 153, 'n_units_l4': 172, 'n_units_l5': 196, 'n_units_l6': 496, 'n_units_l7': 326, 'n_units_l8': 131, 'n_units_l9': 468, 'activation': 'relu', 'lr': 0.00013899885060036682, 'weight_decay': 3.0147311001952118e-05}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 19:04:34,420] Trial 7 finished with value: 0.8579204302971691 and parameters: {'n_layers': 6, 'n_units_l0': 351, 'n_units_l1': 166, 'n_units_l2': 420, 'n_units_l3': 486, 'n_units_l4': 149, 'n_units_l5': 173, 'activation': 'tanh', 'lr': 0.0015255386854217128, 'weight_decay': 2.533405969993659e-05}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 19:17:04,669] Trial 8 finished with value: 0.8362236312912217 and parameters: {'n_layers': 9, 'n_units_l0': 446, 'n_units_l1': 177, 'n_units_l2': 69, 'n_units_l3': 116, 'n_units_l4': 234, 'n_units_l5': 360, 'n_units_l6': 255, 'n_units_l7': 208, 'n_units_l8': 96, 'activation': 'relu', 'lr': 0.0003036762221749425, 'weight_decay': 0.002369019867237493}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 19:28:48,551] Trial 9 finished with value: 0.8604062299467452 and parameters: {'n_layers': 6, 'n_units_l0': 225, 'n_units_l1': 430, 'n_units_l2': 288, 'n_units_l3': 464, 'n_units_l4': 452, 'n_units_l5': 444, 'activation': 'tanh', 'lr': 0.00010592985115080414, 'weight_decay': 0.0023191638153257374}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 19:40:22,319] Trial 10 finished with value: 0.8548151483806985 and parameters: {'n_layers': 5, 'n_units_l0': 497, 'n_units_l1': 189, 'n_units_l2': 209, 'n_units_l3': 266, 'n_units_l4': 381, 'activation': 'tanh', 'lr': 0.0005999649074448246, 'weight_decay': 0.0005832625966546123}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 19:52:04,225] Trial 11 finished with value: 0.8657525727929396 and parameters: {'n_layers': 5, 'n_units_l0': 344, 'n_units_l1': 462, 'n_units_l2': 254, 'n_units_l3': 314, 'n_units_l4': 482, 'activation': 'tanh', 'lr': 0.00011494542920441716, 'weight_decay': 0.0021799661636502377}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 20:03:35,708] Trial 12 finished with value: 0.8620596537409195 and parameters: {'n_layers': 5, 'n_units_l0': 358, 'n_units_l1': 375, 'n_units_l2': 221, 'n_units_l3': 285, 'n_units_l4': 362, 'activation': 'tanh', 'lr': 0.00021442225616403925, 'weight_decay': 0.0006156895789817114}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 20:15:43,880] Trial 13 finished with value: 0.8636064909846747 and parameters: {'n_layers': 9, 'n_units_l0': 355, 'n_units_l1': 500, 'n_units_l2': 220, 'n_units_l3': 284, 'n_units_l4': 500, 'n_units_l5': 62, 'n_units_l6': 59, 'n_units_l7': 59, 'n_units_l8': 433, 'activation': 'tanh', 'lr': 0.00010121021944152198, 'weight_decay': 0.0001920554786909185}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 20:28:04,920] Trial 14 finished with value: 0.8573688010237884 and parameters: {'n_layers': 9, 'n_units_l0': 425, 'n_units_l1': 349, 'n_units_l2': 463, 'n_units_l3': 211, 'n_units_l4': 342, 'n_units_l5': 279, 'n_units_l6': 335, 'n_units_l7': 306, 'n_units_l8': 217, 'activation': 'tanh', 'lr': 0.0004659792543213578, 'weight_decay': 0.008755324599420456}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 20:42:07,793] Trial 15 finished with value: 0.8653708266461265 and parameters: {'n_layers': 6, 'n_units_l0': 51, 'n_units_l1': 226, 'n_units_l2': 362, 'n_units_l3': 57, 'n_units_l4': 297, 'n_units_l5': 220, 'activation': 'tanh', 'lr': 0.0016194157788972997, 'weight_decay': 0.001665140701172863}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 20:56:58,977] Trial 16 finished with value: 0.8638199779671139 and parameters: {'n_layers': 5, 'n_units_l0': 300, 'n_units_l1': 82, 'n_units_l2': 265, 'n_units_l3': 354, 'n_units_l4': 423, 'activation': 'tanh', 'lr': 0.00019205701155373579, 'weight_decay': 0.00010449245607062109}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 21:12:24,845] Trial 17 finished with value: 0.8532428753878898 and parameters: {'n_layers': 8, 'n_units_l0': 417, 'n_units_l1': 489, 'n_units_l2': 174, 'n_units_l3': 330, 'n_units_l4': 229, 'n_units_l5': 333, 'n_units_l6': 380, 'n_units_l7': 388, 'activation': 'tanh', 'lr': 0.0002943428617137564, 'weight_decay': 0.006798211368074729}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 21:28:16,274] Trial 18 finished with value: 0.8607792696236685 and parameters: {'n_layers': 10, 'n_units_l0': 315, 'n_units_l1': 428, 'n_units_l2': 282, 'n_units_l3': 209, 'n_units_l4': 300, 'n_units_l5': 236, 'n_units_l6': 60, 'n_units_l7': 214, 'n_units_l8': 58, 'n_units_l9': 379, 'activation': 'tanh', 'lr': 0.00017437581814437524, 'weight_decay': 0.0009355914912901694}. Best is trial 5 with value: 0.8661374932932497.
+[I 2026-02-08 21:43:35,217] Trial 19 finished with value: 0.8670396692152588 and parameters: {'n_layers': 7, 'n_units_l0': 387, 'n_units_l1': 236, 'n_units_l2': 398, 'n_units_l3': 413, 'n_units_l4': 51, 'n_units_l5': 133, 'n_units_l6': 424, 'activation': 'tanh', 'lr': 0.0013954122706276377, 'weight_decay': 0.00025685634247609346}. Best is trial 19 with value: 0.8670396692152588.
+Number of finished trials: 20
+Best trial: {'n_layers': 7, 'n_units_l0': 387, 'n_units_l1': 236, 'n_units_l2': 398, 'n_units_l3': 413, 'n_units_l4': 51, 'n_units_l5': 133, 'n_units_l6': 424, 'activation': 'tanh', 'lr': 0.0013954122706276377, 'weight_decay': 0.00025685634247609346}
+Retraining on full dataset with best parameters...
+Submission Head:
+          ID  Target
+0  ID_5EGLKX     Low
+1  ID_4AI7RE     Low
+2  ID_V9OB3M     Low
+3  ID_6OI9DI  Medium
+4  ID_H2TN8B     Low
+
+Saved submission_NN_Optuna_PyTorch.csv
