@@ -3,6 +3,7 @@
 | Notebook / Approach              | Public LB Score |
 |----------------------------------|-----------------|
 | `models/extra_trees/extra_trees_k_fold.ipynb`             | **0.899720369**   |
+| `models/NN/nn_optuna.py`             | 0.894612195   |
 | `models/extra_trees.ipynb`             | 0.890852035   |
 | `models/random_forest/random_forest_k_fold.ipynb`             | 0.889257316   |
 | `models/logistic_regressor.ipynb`        | 0.871458891     |
