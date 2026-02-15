@@ -31,8 +31,8 @@ SEED = 42
 set_seed(SEED)
 
 # Load Data
-TRAIN_PATH = 'data/Train_Preprocessed.csv'
-TEST_PATH = 'data/Test_Preprocessed.csv'
+TRAIN_PATH = '../../data/Train_Preprocessed.csv'
+TEST_PATH = '../../data/Test_Preprocessed.csv'
 
 train_df = pd.read_csv(TRAIN_PATH)
 test_df = pd.read_csv(TEST_PATH)
@@ -205,6 +205,7 @@ X_test_processed = preprocessor.transform(X_test_final)
 # 2. Train Final Model
 input_dim = X_processed.shape[1]
 output_dim = len(np.unique(y_encoded))
+print(f'Dims: In -> {input_dim} and Out -> {output_dim}')
 
 final_model = DynamicMLP(input_dim, layers, output_dim, activation_name)
 train_model(final_model, X_processed, y_encoded, epochs=100, batch_size=64, lr=lr, weight_decay=weight_decay, device=device)
